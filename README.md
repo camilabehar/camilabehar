@@ -7,8 +7,8 @@ Actualmente exploro cómo las herramientas impulsadas por IA y el desarrollo web
 
 ### 🚀 Mis Proyectos Actuales
 
-*   **Prime Math:** Fundadora de un emprendimiento educativo enfocado en tutorías de matemáticas, gestionando desde la enseñanza hasta la identidad de marca.
-
+*   **Investigación personal**: Estudio econométrico sobre la relación entre el **crédito no bancario** y la **fragilidad financiera** de los hogares (medida por la dificultad para afrontar fondos de emergencia), utilizando microdatos del *Global Findex* (Banco Mundial) cruzados con indicadores de inflación (*WDI*). El modelo analiza cómo el contexto inflacionario y el nivel de ingresos amplifican la vulnerabilidad financiera, incorporando ahorro formal, acceso a cuentas digitales y efectos fijos por país y año, con foco en resiliencia y diseño de políticas públicas.
+   
 ### 🛠️ Herramientas y Tecnologías
 
 *   **Economía y Análisis:** Modelos Macroeconómicos y econométricos, Teoría del Crecimiento, Análisis de datos.
