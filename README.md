@@ -3,7 +3,7 @@
 🎓 **Estudiante avanzada de Economía en la Universidad de Buenos Aires (UBA)** 
 Apasionada por la intersección entre la teoría económica, política y social con la resolución de problemas analíticos y la aplicación de nuevas tecnologías. 
 
-Actualmente exploro cómo las herramientas impulsadas por IA y el desarrollo web pueden optimizar la gestión de proyectos y la educación.
+Actualmente exploro cómo las herramientas impulsadas por IA pueden optimizar la gestión de proyectos y la investigación.
 
 ### 🚀 Mis Proyectos Actuales
 
